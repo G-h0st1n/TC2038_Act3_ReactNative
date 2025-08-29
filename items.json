@@ -1,0 +1,146 @@
+[
+  {
+    "id": "sm-peter-parker",
+    "label": "Spider-Man (Peter Parker)",
+    "role": "hero",
+    "real_name": "Peter Parker",
+    "abilities": ["wall-crawling", "spider-sense", "superhuman agility", "web-shooters"],
+    "universe": "Earth-616",
+    "affiliations": ["Avengers", "Spider-Family"]
+  },
+  {
+    "id": "sm-gwen-stacy",
+    "label": "Spider-Gwen (Gwen Stacy)",
+    "role": "hero",
+    "real_name": "Gwen Stacy",
+    "abilities": ["wall-crawling", "spider-sense", "enhanced strength", "drumming"],
+    "universe": "Earth-65",
+    "affiliations": ["Spider-Verse", "Spider-Family"]
+  },
+  {
+    "id": "sm-miles-morales",
+    "label": "Spider-Man (Miles Morales)",
+    "role": "hero",
+    "real_name": "Miles Morales",
+    "abilities": ["venom-blast", "camouflage", "wall-crawling", "spider-sense"],
+    "universe": "Earth-1610",
+    "affiliations": ["Champions", "Spider-Family"]
+  },
+  {
+    "id": "ally-mary-jane",
+    "label": "Mary Jane Watson",
+    "role": "ally",
+    "real_name": "Mary Jane Watson",
+    "abilities": ["journalism", "acting", "resourcefulness"],
+    "universe": "Earth-616",
+    "affiliations": ["Daily Bugle", "Spider-Family"]
+  },
+  {
+    "id": "antihero-black-cat",
+    "label": "Black Cat (Felicia Hardy)",
+    "role": "antihero",
+    "real_name": "Felicia Hardy",
+    "abilities": ["acrobatics", "martial arts", "probability manipulation"],
+    "universe": "Earth-616",
+    "affiliations": ["Thieves Guild", "Spider-Family"]
+  },
+  {
+    "id": "vill-green-goblin",
+    "label": "Green Goblin (Norman Osborn)",
+    "role": "villain",
+    "real_name": "Norman Osborn",
+    "abilities": ["goblin formula strength", "glider mastery", "advanced weaponry"],
+    "universe": "Earth-616",
+    "affiliations": ["Oscorp"]
+  },
+  {
+    "id": "vill-doctor-octopus",
+    "label": "Doctor Octopus (Otto Octavius)",
+    "role": "villain",
+    "real_name": "Otto Octavius",
+    "abilities": ["mechanical tentacles", "genius-level intellect", "strategist"],
+    "universe": "Earth-616",
+    "affiliations": ["Sinister Six"]
+  },
+  {
+    "id": "antihero-venom",
+    "label": "Venom (Eddie Brock)",
+    "role": "antihero",
+    "real_name": "Eddie Brock",
+    "abilities": ["symbiote bonding", "shape-shifting", "enhanced strength"],
+    "universe": "Earth-616",
+    "affiliations": ["Lethal Protector", "Spider-Family"]
+  },
+  {
+    "id": "vill-carnage",
+    "label": "Carnage (Cletus Kasady)",
+    "role": "villain",
+    "real_name": "Cletus Kasady",
+    "abilities": ["symbiote tendrils", "blade morphing", "regeneration"],
+    "universe": "Earth-616",
+    "affiliations": []
+  },
+  {
+    "id": "vill-sandman",
+    "label": "Sandman (Flint Marko)",
+    "role": "villain",
+    "real_name": "Flint Marko",
+    "abilities": ["sand morphing", "size/density control", "enhanced durability"],
+    "universe": "Earth-616",
+    "affiliations": ["Sinister Six"]
+  },
+  {
+    "id": "vill-electro",
+    "label": "Electro (Max Dillon)",
+    "role": "villain",
+    "real_name": "Max Dillon",
+    "abilities": ["electrokinesis", "energy absorption", "electric projection"],
+    "universe": "Earth-616",
+    "affiliations": ["Sinister Six"]
+  },
+  {
+    "id": "vill-lizard",
+    "label": "Lizard (Dr. Curt Connors)",
+    "role": "villain",
+    "real_name": "Curtis Connors",
+    "abilities": ["regeneration", "super strength", "reptilian physiology"],
+    "universe": "Earth-616",
+    "affiliations": []
+  },
+  {
+    "id": "vill-mysterio",
+    "label": "Mysterio (Quentin Beck)",
+    "role": "villain",
+    "real_name": "Quentin Beck",
+    "abilities": ["illusion mastery", "special effects tech", "chemistry"],
+    "universe": "Earth-616",
+    "affiliations": ["Sinister Six"]
+  },
+  {
+    "id": "vill-kingpin",
+    "label": "Kingpin (Wilson Fisk)",
+    "role": "villain",
+    "real_name": "Wilson Fisk",
+    "abilities": ["criminal mastermind", "peak human strength", "tactical planning"],
+    "universe": "Earth-616",
+    "affiliations": ["Fisk Enterprises", "The Hand"]
+  },
+  {
+    "id": "vill-vulture",
+    "label": "Vulture (Adrian Toomes)",
+    "role": "villain",
+    "real_name": "Adrian Toomes",
+    "abilities": ["flight harness", "enhanced strength", "aerial combat"],
+    "universe": "Earth-616",
+    "affiliations": ["Sinister Six"]
+  },
+  {
+    "id": "vill-kraven",
+    "label": "Kraven the Hunter (Sergei Kravinoff)",
+    "role": "villain",
+    "real_name": "Sergei Kravinoff",
+    "abilities": ["master hunter", "enhanced senses", "serum-enhanced physique"],
+    "universe": "Earth-616",
+    "affiliations": ["Sinister Six"]
+  }
+]
